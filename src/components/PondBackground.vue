@@ -169,7 +169,7 @@ function petal() {
 }
 
 function onTap(e) {
-  if (e.target.closest && e.target.closest('a,button,input,textarea,select,[data-nofx]')) return
+  if (e.target.closest && e.target.closest('a,button,input,textarea,select,[role="button"],[data-nofx]')) return
   const x = e.clientX, y = e.clientY
   ring(x, y, { d: 190, a: 0.75, t: 2.1, n: 3 })
   if (reduceMotion) return
