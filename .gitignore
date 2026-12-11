@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment files (kalau nanti ada API key, jangan pernah ter-commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.suo
+
+# Catatan kerja pribadi (berisi path lokal dan to-do internal)
+SESSION_STATE.md
+PROJECT_STATE.md
+
+# Output screenshot dari tools/shots.mjs dan hasil render sementara
+shots/
+screenshots/
+
+# Python cache dari tools/*.py
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sumber mentah aset (tools/cutout.py membaca dari assets/ide), tidak ikut repo
+assets/ide/
+*.psd
+*.ai
+*.fig
+
+# Arsip dan file sementara
+*.zip
+*.tmp

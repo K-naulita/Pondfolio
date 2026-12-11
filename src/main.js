@@ -1,0 +1,13 @@
+import { createApp } from 'vue'
+import '@fontsource/cormorant-garamond/500.css'
+import '@fontsource/cormorant-garamond/600.css'
+import '@fontsource/cormorant-garamond/500-italic.css'
+import '@fontsource/playfair-display/600.css'
+import '@fontsource/playfair-display/600-italic.css'
+import '@fontsource/instrument-serif/400.css'
+import '@fontsource/inter/400.css'
+import '@fontsource/inter/500.css'
+import './style.css'
+import App from './App.vue'
+import router from './router'
+createApp(App).use(router).mount('#app')
